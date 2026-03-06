@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joke Chat Bot</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f0f0f0; position: relative; overflow-x: hidden; }
+        #mr-fish { position: fixed; bottom: 20px; width: 300px; height: auto; z-index: 1000; animation: swim 15s linear infinite; }
+        @keyframes swim {
+            0% { left: -400px; transform: scaleX(-1); }
+            48% { left: calc(100% - 50px); transform: scaleX(-1); }
+            50% { left: calc(100% - 50px); transform: scaleX(1); }
+            98% { left: -400px; transform: scaleX(1); }
+            100% { left: -400px; transform: scaleX(-1); }
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        h1 { text-align: center; color: #333; margin-bottom: 20px; }
+        #chat-box { background: white; border-radius: 8px; padding: 20px; height: 500px; overflow-y: auto; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .message { margin-bottom: 15px; padding: 10px; border-radius: 5px; white-space: pre-wrap; word-wrap: break-word; display: flex; align-items: flex-start; gap: 10px; }
+        .message img { width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0; }
+        .message-content { flex: 1; }
+        .user { background: #007bff; color: white; flex-direction: row-reverse; }
+        .assistant { background: #e9ecef; color: #333; }
+        #input-area { display: flex; gap: 10px; }
+        #user-input { flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px; }
+        #send-btn, #clear-btn { padding: 12px 24px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 14px; }
+        #send-btn:hover, #clear-btn:hover { background: #0056b3; }
+        #send-btn:disabled, #clear-btn:disabled { background: #ccc; cursor: not-allowed; }
+        #clear-btn { background: #6c757d; }
+        #clear-btn:hover { background: #5a6268; }
+    </style>
+</head>
+<body>
+    <img id="mr-fish" src="/images/mr-fish.png" alt="Mr Fish">
+    <div class="container">
+        <h1>Joke Chat Bot</h1>
+        <div id="chat-box"></div>
+        <div id="input-area">
+            <input type="text" id="user-input" placeholder="Ask me about jokes..." />
+            <button id="send-btn">Send</button>
+            <button id="clear-btn">Clear</button>
+        </div>
+    </div>
+
+    <script>
+        const chatBox = document.getElementById('chat-box');
+        const userInput = document.getElementById('user-input');
+        const sendBtn = document.getElementById('send-btn');
+
+        function addMessage(text, type) {
+            const msg = document.createElement('div');
+            msg.className = `message ${type}`;
+            
+            // Add avatar
+            const avatar = document.createElement('img');
+            avatar.src = type === 'assistant' ? '/images/bopo.png' : '/images/pizza-man.png';
+            avatar.alt = type === 'assistant' ? 'Bot Avatar' : 'User Avatar';
+            avatar.onerror = function() { this.style.display = 'none'; };
+            msg.appendChild(avatar);
+            
+            // Add message content
+            const content = document.createElement('div');
+            content.className = 'message-content';
+            // Convert markdown bold to HTML
+            let formattedText = text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            // Convert newlines to br tags
+            formattedText = formattedText.replace(/\n/g, '<br>');
+            content.innerHTML = formattedText;
+            msg.appendChild(content);
+            
+            chatBox.appendChild(msg);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        async function sendMessage() {
+            const message = userInput.value.trim();
+            if (!message) return;
+
+            addMessage(message, 'user');
+            userInput.value = '';
+            sendBtn.disabled = true;
+
+            try {
+                const response = await fetch('/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ message })
+                });
+
+                const data = await response.json();
+                if (data.error) {
+                    addMessage(`Error: ${data.error}`, 'assistant');
+                } else {
+                    addMessage(data.response, 'assistant');
+                }
+            } catch (error) {
+                addMessage(`Error: ${error.message}`, 'assistant');
+            }
+
+            sendBtn.disabled = false;
+            userInput.focus();
+        }
+
+        sendBtn.addEventListener('click', sendMessage);
+        userInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') sendMessage();
+        });
+
+        document.getElementById('clear-btn').addEventListener('click', async () => {
+            try {
+                await fetch('/clear', { method: 'POST' });
+                chatBox.innerHTML = '';
+            } catch (error) {
+                console.error('Error clearing chat:', error);
+            }
+        });
+    </script>
+</body>
+</html>

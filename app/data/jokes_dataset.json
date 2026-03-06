@@ -1,0 +1,673 @@
+[
+  {
+    "id": 21,
+    "category": "Programming",
+    "setup": "Why are modern programming languages so materialistic?",
+    "delivery": "Because they are object-oriented.",
+    "type": "twopart"
+  },
+  {
+    "id": 231,
+    "category": "Programming",
+    "setup": "Why do programmers prefer using the dark mode?",
+    "delivery": "Because light attracts bugs.",
+    "type": "twopart"
+  },
+  {
+    "id": 246,
+    "category": "Christmas",
+    "setup": "What's Santa's favourite type of music?",
+    "delivery": "Wrap!",
+    "type": "twopart"
+  },
+  {
+    "id": 51,
+    "category": "Programming",
+    "setup": "So what's a set of predefined steps the government might take to preserve the environment?",
+    "delivery": "An Al-Gore-ithm.",
+    "type": "twopart"
+  },
+  {
+    "id": 318,
+    "category": "Programming",
+    "text": "I'd tell you a joke about NAT but I would have to translate.",
+    "type": "single"
+  },
+  {
+    "id": 243,
+    "category": "Christmas",
+    "setup": "What kind of motorbike does Santa ride?",
+    "delivery": "A Holly Davidson!",
+    "type": "twopart"
+  },
+  {
+    "id": 242,
+    "category": "Christmas",
+    "setup": "Why did Santa's helper see the doctor?",
+    "delivery": "Because he had a low \"elf\" esteem!",
+    "type": "twopart"
+  },
+  {
+    "id": 40,
+    "category": "Programming",
+    "text": "Debugging: Removing the needles from the haystack.",
+    "type": "single"
+  },
+  {
+    "id": 251,
+    "category": "Christmas",
+    "setup": "Why couldn't the skeleton go to the Christmas party?",
+    "delivery": "Because he had no body to go with!",
+    "type": "twopart"
+  },
+  {
+    "id": 181,
+    "category": "Misc",
+    "setup": "Why was the river rich?",
+    "delivery": "Because it had two banks.",
+    "type": "twopart"
+  },
+  {
+    "id": 258,
+    "category": "Programming",
+    "text": "UDP is better in the COVID era since it avoids unnecessary handshakes.",
+    "type": "single"
+  },
+  {
+    "id": 25,
+    "category": "Programming",
+    "text": "ASCII silly question, get a silly ANSI.",
+    "type": "single"
+  },
+  {
+    "id": 292,
+    "category": "Christmas",
+    "setup": "Whats the Grinchs least favorite band?",
+    "delivery": "The Who.",
+    "type": "twopart"
+  },
+  {
+    "id": 295,
+    "category": "Spooky",
+    "setup": "What is in a ghost's nose?",
+    "delivery": "Boo-gers.",
+    "type": "twopart"
+  },
+  {
+    "id": 241,
+    "category": "Christmas",
+    "setup": "Why does Santa have three gardens?",
+    "delivery": "So he can 'ho ho ho'!",
+    "type": "twopart"
+  },
+  {
+    "id": 73,
+    "category": "Pun",
+    "text": "A horse walks into a bar.\n\"Hey\", the Bartender says.\n\"Sure\", the horse replies.",
+    "type": "single"
+  },
+  {
+    "id": 36,
+    "category": "Programming",
+    "text": "\"Knock, knock.\"\n\"Who's there?\"\n\n[very long pause]\n\n\"Java.\"",
+    "type": "single"
+  },
+  {
+    "id": 219,
+    "category": "Pun",
+    "text": "I was struggling to figure out how lightning works, but then it struck me.",
+    "type": "single"
+  },
+  {
+    "id": 289,
+    "category": "Pun",
+    "setup": "Why does the size of the snack not matter to a giraffe?",
+    "delivery": "Because even a little bit goes a long way.",
+    "type": "twopart"
+  },
+  {
+    "id": 190,
+    "category": "Pun",
+    "text": "To whoever stole my copy of Microsoft Office, I will find you. You have my Word!",
+    "type": "single"
+  },
+  {
+    "id": 240,
+    "category": "Christmas",
+    "setup": "What does Santa suffer from if he gets stuck in a chimney?",
+    "delivery": "Claustrophobia!",
+    "type": "twopart"
+  },
+  {
+    "id": 212,
+    "category": "Pun",
+    "setup": "Has COVID-19 forced you to wear glasses and a mask at the same time?",
+    "delivery": "If so, you may be entitled to condensation.",
+    "type": "twopart"
+  },
+  {
+    "id": 129,
+    "category": "Pun",
+    "setup": "What do you call a pile of kittens?",
+    "delivery": "A meowntain.",
+    "type": "twopart"
+  },
+  {
+    "id": 93,
+    "category": "Misc",
+    "setup": "My mother said, \"You won't amount to anything because you always procrastinate.\"",
+    "delivery": "I said, \"Oh yeah... Just you wait.\"",
+    "type": "twopart"
+  },
+  {
+    "id": 271,
+    "category": "Misc",
+    "setup": "What does the mermaid wear to math class?",
+    "delivery": "Algae-bra.",
+    "type": "twopart"
+  },
+  {
+    "id": 194,
+    "category": "Misc",
+    "text": "Relationship Status: just tried to reach for my dog's paw and he pulled it away so I pretended I was reaching for the remote.",
+    "type": "single"
+  },
+  {
+    "id": 270,
+    "category": "Misc",
+    "text": "Never date a baker. They're too kneady.",
+    "type": "single"
+  },
+  {
+    "id": 302,
+    "category": "Pun",
+    "setup": "I can't believe I got fired from the calendar factory.",
+    "delivery": "All I did was take a day off.",
+    "type": "twopart"
+  },
+  {
+    "id": 280,
+    "category": "Pun",
+    "setup": "I just saw my wife trip over and drop a basket full of ironed clothes.",
+    "delivery": "I watched it all unfold.",
+    "type": "twopart"
+  },
+  {
+    "id": 269,
+    "category": "Pun",
+    "setup": "You see, mountains aren't just funny.",
+    "delivery": "They are hill areas.",
+    "type": "twopart"
+  },
+  {
+    "id": 184,
+    "category": "Pun",
+    "text": "Two fish in a tank. One turns to the other and says, \"Do you know how to drive this thing?\"",
+    "type": "single"
+  },
+  {
+    "id": 222,
+    "category": "Misc",
+    "setup": "Why was the mushroom always invited to parties?",
+    "delivery": "Cause he's a fungi.",
+    "type": "twopart"
+  },
+  {
+    "id": 209,
+    "category": "Pun",
+    "setup": "What do you call a deer with no eyes?",
+    "delivery": "No eye deer.",
+    "type": "twopart"
+  },
+  {
+    "id": 1,
+    "category": "Programming",
+    "setup": "How many programmers does it take to screw in a light bulb?",
+    "delivery": "None. It's a hardware problem.",
+    "type": "twopart"
+  },
+  {
+    "id": 252,
+    "category": "Christmas",
+    "setup": "Why does Santa go down the chimney?",
+    "delivery": "Because it soots him!",
+    "type": "twopart"
+  },
+  {
+    "id": 189,
+    "category": "Pun",
+    "setup": "What did the customer say to the waiter?",
+    "delivery": "I'm all fed up with your service.",
+    "type": "twopart"
+  },
+  {
+    "id": 282,
+    "category": "Pun",
+    "setup": "My employer came running to me and said, \"I was looking for you all day! Where the hell have you been?\"",
+    "delivery": "I replied, \"Good employees are hard to find.\"",
+    "type": "twopart"
+  },
+  {
+    "id": 214,
+    "category": "Pun",
+    "setup": "I walked into a bar once.",
+    "delivery": "It really hurt my head.",
+    "type": "twopart"
+  },
+  {
+    "id": 52,
+    "category": "Programming",
+    "setup": "Why do Java programmers hate communism?",
+    "delivery": "They don't want to live in a classless society.",
+    "type": "twopart"
+  },
+  {
+    "id": 263,
+    "category": "Programming",
+    "setup": "Why are Assembly programmers always soaking wet?",
+    "delivery": "They work below C-level.",
+    "type": "twopart"
+  },
+  {
+    "id": 284,
+    "category": "Pun",
+    "setup": "Which part of the hospital has the least privacy?",
+    "delivery": "The ICU.",
+    "type": "twopart"
+  },
+  {
+    "id": 307,
+    "category": "Misc",
+    "setup": "What's the difference between England and a tea bag?",
+    "delivery": "The tea bag stays in the cup longer.",
+    "type": "twopart"
+  },
+  {
+    "id": 47,
+    "category": "Programming",
+    "setup": "Why did the functional programmer get thrown out of school?",
+    "delivery": "Because he refused to take classes.",
+    "type": "twopart"
+  },
+  {
+    "id": 11,
+    "category": "Programming",
+    "setup": "Why do programmers confuse Halloween and Christmas?",
+    "delivery": "Because Oct 31 = Dec 25",
+    "type": "twopart"
+  },
+  {
+    "id": 247,
+    "category": "Christmas",
+    "setup": "What do Santa's little helpers learn at school?",
+    "delivery": "The elf-abet!\n",
+    "type": "twopart"
+  },
+  {
+    "id": 278,
+    "category": "Pun",
+    "setup": "Which is faster, Hot or cold?",
+    "delivery": "Hot, because you can catch a cold",
+    "type": "twopart"
+  },
+  {
+    "id": 300,
+    "category": "Programming",
+    "text": "I have a joke about Stack Overflow, but you would say it's a duplicate.",
+    "type": "single"
+  },
+  {
+    "id": 199,
+    "category": "Pun",
+    "text": "Today, my son asked \"Can I have a book mark?\" and I burst into tears.\n11 years old and he still doesn't know my name is Brian.",
+    "type": "single"
+  },
+  {
+    "id": 126,
+    "category": "Programming",
+    "setup": "How do you generate a random string?",
+    "delivery": "Put a Windows user in front of Vim and tell them to exit.",
+    "type": "twopart"
+  },
+  {
+    "id": 124,
+    "category": "Pun",
+    "setup": "What time did the man go to the dentist?",
+    "delivery": "Tooth hurt-y.",
+    "type": "twopart"
+  },
+  {
+    "id": 125,
+    "category": "Pun",
+    "text": "I'm reading a book about anti-gravity. It's impossible to put down!",
+    "type": "single"
+  },
+  {
+    "id": 26,
+    "category": "Programming",
+    "setup": "What do you get if you lock a monkey in a room with a typewriter for 8 hours?",
+    "delivery": "A regular expression.",
+    "type": "twopart"
+  },
+  {
+    "id": 272,
+    "category": "Misc",
+    "text": "My husband and I were happy for 20 years. And then we met.",
+    "type": "single"
+  },
+  {
+    "id": 86,
+    "category": "Pun",
+    "setup": "I hate Russian matryoshka dolls.",
+    "delivery": "They're so full of themselves.",
+    "type": "twopart"
+  },
+  {
+    "id": 42,
+    "category": "Programming",
+    "text": "Debugging is like being the detective in a crime movie where you're also the murderer at the same time.",
+    "type": "single"
+  },
+  {
+    "id": 225,
+    "category": "Programming",
+    "setup": "Why do they call it hyper terminal?",
+    "delivery": "Too much Java.",
+    "type": "twopart"
+  },
+  {
+    "id": 176,
+    "category": "Pun",
+    "setup": "What do you call 4 Mexicans in quicksand?",
+    "delivery": "Quatro Sinko.",
+    "type": "twopart"
+  },
+  {
+    "id": 45,
+    "category": "Programming",
+    "text": "Judge: \"I sentence you to the maximum punishment...\"\nMe (thinking): \"Please be death, please be death...\"\nJudge: \"Learn Java!\"\nMe: \"Damn.\"",
+    "type": "single"
+  },
+  {
+    "id": 80,
+    "category": "Misc",
+    "setup": "My wife left me because I'm too insecure and paranoid.",
+    "delivery": "Oh wait, never mind. She was just getting the mail.",
+    "type": "twopart"
+  },
+  {
+    "id": 254,
+    "category": "Misc",
+    "setup": "Why are cats so good at video games?",
+    "delivery": "They have nine lives.",
+    "type": "twopart"
+  },
+  {
+    "id": 85,
+    "category": "Pun",
+    "setup": "Why did the Romanian stop reading?",
+    "delivery": "They wanted to give the Bucharest.",
+    "type": "twopart"
+  },
+  {
+    "id": 20,
+    "category": "Programming",
+    "text": "\"We messed up the keming again guys.\"",
+    "type": "single"
+  },
+  {
+    "id": 28,
+    "category": "Programming",
+    "text": "Two C strings walk into a bar.\nThe bartender asks \"What can I get ya?\"\nThe first string says \"I'll have a gin and tonic.\"\nThe second string thinks for a minute, then says \"I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@\"\nThe first string apologizes, \"You'll have to excuse my friend, he's not null-terminated.\"",
+    "type": "single"
+  },
+  {
+    "id": 146,
+    "category": "Programming",
+    "setup": "How did you make your friend rage?",
+    "delivery": "I implemented a greek question mark in his JavaScript code.",
+    "type": "twopart"
+  },
+  {
+    "id": 230,
+    "category": "Pun",
+    "setup": "How much did your chimney cost?",
+    "delivery": "Nothing, it was on the house.",
+    "type": "twopart"
+  },
+  {
+    "id": 55,
+    "category": "Programming",
+    "setup": "What is a dying programmer's last program?",
+    "delivery": "Goodbye, world!",
+    "type": "twopart"
+  },
+  {
+    "id": 18,
+    "category": "Programming",
+    "text": "\"Honey, go to the store and buy some eggs.\"\n\"OK.\"\n\"Oh and while you're there, get some milk.\"\nHe never returned.",
+    "type": "single"
+  },
+  {
+    "id": 221,
+    "category": "Pun",
+    "setup": "Why do cows wear bells?",
+    "delivery": "Because their horns don't work!",
+    "type": "twopart"
+  },
+  {
+    "id": 48,
+    "category": "Programming",
+    "setup": ".NET developers are picky when it comes to food.",
+    "delivery": "They only like chicken NuGet.",
+    "type": "twopart"
+  },
+  {
+    "id": 244,
+    "category": "Christmas",
+    "setup": "What says Oh Oh Oh?",
+    "delivery": "Santa walking backwards!",
+    "type": "twopart"
+  },
+  {
+    "id": 237,
+    "category": "Pun",
+    "text": "I have a joke about trickle down economics, but 99% of you will never get it.",
+    "type": "single"
+  },
+  {
+    "id": 22,
+    "category": "Programming",
+    "text": "If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.",
+    "type": "single"
+  },
+  {
+    "id": 275,
+    "category": "Pun",
+    "setup": "Did you hear about the claustrophobic astronaut?",
+    "delivery": "He just needed a little space.",
+    "type": "twopart"
+  },
+  {
+    "id": 131,
+    "category": "Programming",
+    "text": "Four engineers get into a car. The car won't start.\nThe Mechanical engineer says \"It's a broken starter\".\nThe Electrical engineer says \"Dead battery\".\nThe Chemical engineer says \"Impurities in the gasoline\".\nThe IT engineer says \"Hey guys, I have an idea: How about we all get out of the car and get back in\".",
+    "type": "single"
+  },
+  {
+    "id": 216,
+    "category": "Misc",
+    "setup": "How do construction workers party?",
+    "delivery": "They raise the roof.",
+    "type": "twopart"
+  },
+  {
+    "id": 249,
+    "category": "Christmas",
+    "setup": "Who hides in the bakery at Christmas?",
+    "delivery": "A mince spy!",
+    "type": "twopart"
+  },
+  {
+    "id": 283,
+    "category": "Pun",
+    "setup": "The other day my wife asked me to pass her lipstick, but I accidentally gave her a glue stick.",
+    "delivery": "She still isn't talking to me.",
+    "type": "twopart"
+  },
+  {
+    "id": 17,
+    "category": "Programming",
+    "setup": "How can you tell an extroverted programmer?",
+    "delivery": "He looks at YOUR shoes when he's talking.",
+    "type": "twopart"
+  },
+  {
+    "id": 311,
+    "category": "Pun",
+    "setup": "Do you know what killed the man who had a two ton pumpkin fall on him?",
+    "delivery": "He was squashed.",
+    "type": "twopart"
+  },
+  {
+    "id": 191,
+    "category": "Pun",
+    "setup": "Why did the koala get rejected?",
+    "delivery": "Because he did not have any koalafication.",
+    "type": "twopart"
+  },
+  {
+    "id": 287,
+    "category": "Misc",
+    "text": "A perfectionist walked into a bar... apparently, the bar was not set high enough.",
+    "type": "single"
+  },
+  {
+    "id": 175,
+    "category": "Pun",
+    "setup": "What do you call a witch at the beach?",
+    "delivery": "A Sandwich.",
+    "type": "twopart"
+  },
+  {
+    "id": 294,
+    "category": "Spooky",
+    "setup": "Why do ghosts go on diets?",
+    "delivery": "So they can keep their ghoulish figures.",
+    "type": "twopart"
+  },
+  {
+    "id": 3,
+    "category": "Programming",
+    "text": "A programmer puts two glasses on his bedside table before going to sleep.\nA full one, in case he gets thirsty, and an empty one, in case he doesn't.",
+    "type": "single"
+  },
+  {
+    "id": 79,
+    "category": "Pun",
+    "setup": "So I made a graph of all my past relationships.",
+    "delivery": "It has an ex axis and a why axis.",
+    "type": "twopart"
+  },
+  {
+    "id": 195,
+    "category": "Pun",
+    "setup": "What do you call a cow with no legs?",
+    "delivery": "Ground beef.",
+    "type": "twopart"
+  },
+  {
+    "id": 198,
+    "category": "Pun",
+    "setup": "What did the cell say when his sister cell stepped on his foot?",
+    "delivery": "Mitosis.",
+    "type": "twopart"
+  },
+  {
+    "id": 77,
+    "category": "Misc",
+    "setup": "I WRITE MY JOKES IN CAPITALS.",
+    "delivery": "THIS ONE WAS WRITTEN IN PARIS.",
+    "type": "twopart"
+  },
+  {
+    "id": 44,
+    "category": "Programming",
+    "text": "Have a great weekend!\nI hope your code behaves the same on Monday as it did on Friday.",
+    "type": "single"
+  },
+  {
+    "id": 296,
+    "category": "Spooky",
+    "setup": "What's it like to be kissed by a vampire?",
+    "delivery": "It's a pain in the neck.",
+    "type": "twopart"
+  },
+  {
+    "id": 276,
+    "category": "Misc",
+    "setup": "\"99.9% of the people are dumb!\"",
+    "delivery": "\"Fortunately I belong to the remaining 1%\"",
+    "type": "twopart"
+  },
+  {
+    "id": 37,
+    "category": "Programming",
+    "text": "Programming is 10% science, 20% ingenuity, and 70% getting the ingenuity to work with the science.",
+    "type": "single"
+  },
+  {
+    "id": 49,
+    "category": "Programming",
+    "setup": "Why do programmers wear glasses?",
+    "delivery": "Because they need to C#",
+    "type": "twopart"
+  },
+  {
+    "id": 234,
+    "category": "Misc",
+    "text": "My parents raised me as an only child, which really annoyed my younger brother.",
+    "type": "single"
+  },
+  {
+    "id": 312,
+    "category": "Spooky",
+    "setup": "I'm not saying my son is ugly...",
+    "delivery": "But on Halloween he went to tell the neighbors to turn down their TV and they gave him some candy.",
+    "type": "twopart"
+  },
+  {
+    "id": 316,
+    "category": "Pun",
+    "setup": "What do you call a caveman's fart?",
+    "delivery": "A blast from the past.",
+    "type": "twopart"
+  },
+  {
+    "id": 255,
+    "category": "Pun",
+    "setup": "Why did the banana go see a doctor?",
+    "delivery": "Because it wasn't peeling well.",
+    "type": "twopart"
+  },
+  {
+    "id": 46,
+    "category": "Programming",
+    "setup": "What's the object-oriented way to become wealthy?",
+    "delivery": "Inheritance.",
+    "type": "twopart"
+  },
+  {
+    "id": 24,
+    "category": "Programming",
+    "text": "A byte walks into a bar looking miserable.\nThe bartender asks it: \"What's wrong buddy?\"\n\"Parity error.\" it replies. \n\"Ah that makes sense, I thought you looked a bit off.\"",
+    "type": "single"
+  },
+  {
+    "id": 147,
+    "category": "Pun",
+    "setup": "The gas Argon walks into a bar.\nThe barkeeper says \"What would you like to drink?\"",
+    "delivery": "But Argon doesn't react.",
+    "type": "twopart"
+  }
+]
